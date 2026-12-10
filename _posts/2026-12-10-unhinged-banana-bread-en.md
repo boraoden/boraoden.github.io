@@ -8,7 +8,7 @@ layout: post
 categories:
 published: true
 ---
-if i would choose a brand new nickname for my internet persona, _unhinged banana bread_ would be super cool. recently i have downloaded and tried using a dating app, for the first time in my life. one my closest friends suggested me hinge, also zohran mamdani met his partner there, xd. so i gave my shot but it was maybe the poorest decision of my last months ever. dating apps have always been weird places as far as i observed, yet in turkey and as a male, it's the worst combo. 
+if i would choose a brand new nickname for my internet persona, _unhinged banana bread_ would be super cool. recently i have downloaded and tried using a dating app, for the first time in my life. one my closest friends suggested me hinge, also zohran mamdani met his partner there, xd. so i took my shot but it was maybe the poorest decision of my last months ever. dating apps have always been weird places as far as i observed, yet in turkey and as a male, it's the worst combo. 
 
 i mean it was partially my fault too, since i don't have so many cool photos and any male-model-handsomeness, my first impression to the opposite sex probably was not so appealing. i got a few matches though, won't give more details but they were all weird in many ways. i am also not the best skilled texter too probably. some people randomly remove you instead of a match, some accuse you about something really inaccurate from a thing you asked. some really makes you feel like you are doing an interview. there are people who are cool but you or they usually feel something is off and don't feel so much attraction i assume. some people you just talk because you are bored and when you are bored of them too, it's painful to decide to not talk anymore.
 
