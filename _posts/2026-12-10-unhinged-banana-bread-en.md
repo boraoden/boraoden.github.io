@@ -22,4 +22,4 @@ until next time,
 
 yours, un-hinged banana bread.
 
-![]({{site.baseurl}}/images/white.jpg)
+![]({{site.baseurl}}/images/ubb.jpg)
