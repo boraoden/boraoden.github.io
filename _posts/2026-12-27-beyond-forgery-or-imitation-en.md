@@ -2,7 +2,7 @@
 date: 2026-12-27
 tags:
   - writings/boraodennet
-title: beyond forgery or imitation
+title: beyond forgery or imitation - en
 permalink: /beyond-forgery-or-imitation-en
 layout: post
 categories:
